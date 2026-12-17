@@ -1,4 +1,4 @@
-# The Weebing
+# The Weebing Co
 
 Boutique en ligne : meubles et décoration en bois. Bilingue français / العربية.
 
