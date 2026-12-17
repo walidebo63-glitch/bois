@@ -280,7 +280,7 @@ function CP(n){const e=document.getElementById('f_ct');if(e)e.value=n;CH();const
 function CH(){const l=document.getElementById('cl');if(l)l.hidden=true}
 function go(k){
  const v=i=>($('#f_'+i)||{value:''}).value.trim();
- if(k!='e'&&D.wa==WA0)return er(t('e_wa'));
+ if(k!='e'&&D.wa==WA0&&!shOk())return er(t('e_wa'));
  if(!v('n')||!v('ph')||!v('ct')||!v('ad'))return er(t('e_all'));
  if(!okPh(v('ph')))return er(t('e_ph'));
  const p=sel.p,c=calc(),pk=sel.k!=null?' – '+p.packs[sel.k].n:'',
