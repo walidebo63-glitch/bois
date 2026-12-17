@@ -285,7 +285,7 @@ function go(k){
  if(!okPh(v('ph')))return er(t('e_ph'));
  const p=sel.p,c=calc(),pk=sel.k!=null?' – '+p.packs[sel.k].n:'',
  m=`${t('msg')}\n${t('pr')}: ${nm(p)}${pk}\n`+(sel.c?`${t('co')}: ${cn(sel.c)}\n`:'')+(sel.s?`${t('sz')}: ${sel.s}\n`:'')+`${t('q')}: ${c.q}\n${t('st')}: ${c.sub} DH\n`+(D.ship.fee>0?`${t('sh')}: ${c.fee?c.fee+' DH':t('fr_')}\n`:'')+`${t('tot')}: ${c.tot} DH\n${t('name')}: ${v('n')}\n${t('ph')}: ${v('ph')}\n${t('ca')}: ${v('ad')}`;
- const d=new Date(),pad=n=>String(n).padStart(2,'0'),dt=pad(d.getDate())+'/'+pad(d.getMonth()+1)+'/'+d.getFullYear(),no='HT'+pad(d.getDate())+pad(d.getMonth()+1)+'-'+pad(d.getHours())+pad(d.getMinutes()),
+ const d=new Date(),pad=n=>String(n).padStart(2,'0'),dt=pad(d.getDate())+'/'+pad(d.getMonth()+1)+'/'+d.getFullYear(),no='WB'+pad(d.getDate())+pad(d.getMonth()+1)+'-'+pad(d.getHours())+pad(d.getMinutes()),
  ln=[no,dt,v('n'),v('ph'),v('ad'),v('ct'),p.fr+pk+' · '+c.tot+' DH',sel.c||'-',sel.s||'-',c.q].join(' | '),full=m+'\n\n'+no+' · '+dt+'\nExcel :\n'+ln,
  u=k=='e'?'mailto:'+D.em+'?subject='+encodeURIComponent(t('msg')+' '+no)+'&body='+encodeURIComponent(full):'https://wa.me/'+D.wa+'?text='+encodeURIComponent(full);
  LAST={full,u,k,m:m+'\n'+no+' · '+dt,f:ff()};trk('Lead');ship(ln,v('n'),no)}
